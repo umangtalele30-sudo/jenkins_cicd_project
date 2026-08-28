@@ -1,5 +1,6 @@
 import os
 import json
+import random
 
 
 # Create accounts.json if it doesn't exist
@@ -18,6 +19,11 @@ if not os.path.exists("accounts.json"):
         "4149": {
             "name": "Harshal Chopade",
             "balance": 70000,
+            "transactions": []
+        },
+        "1972": {
+            "name": "Arun Talele",
+            "balance": 0,
             "transactions": []
         }
     }
