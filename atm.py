@@ -23,7 +23,7 @@ if not os.path.exists("accounts.json"):
         },
         "1972": {
             "name": "Arun Talele",
-            "balance": 0,
+            "balance": 100000,
             "transactions": []
         }
     }
