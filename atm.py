@@ -13,7 +13,7 @@ if not os.path.exists("accounts.json"):
         },
         "9604": {
             "name": "Utkarsha Chopade",
-            "balance": 25000,
+            "balance": 30000,
             "transactions": []
         },
         "4149": {
